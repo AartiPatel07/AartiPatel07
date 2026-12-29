@@ -4,7 +4,7 @@ I build computer vision and machine learning systems in Python, from model infer
 
 **Open to:** AI/ML Engineer · Computer Vision Engineer · Generative AI Engineer · Python Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1D4E89?style=flat-square)](https://www.linkedin.com/in/aarti-patel-252908259)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1D4E89?style=flat-square)](https://linkedin.com/in/aarti-patel03)
 
 ---
 
