@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Aarti Patel, AI/ML Engineer. Computer Vision, Deep Learning, Python.">
+  <rect width="1200" height="300" rx="12" fill="#0A192F"/>
+  <g stroke="#1E3A5F" stroke-width="1.5" fill="none">
+    <path d="M850 60 960 110 850 160M850 160 960 210 850 250M960 110 1070 150 960 210M850 60 960 210M850 250 960 110"/>
+  </g>
+  <g fill="#4EA8DE">
+    <circle cx="850" cy="60" r="7"/><circle cx="850" cy="160" r="7"/><circle cx="850" cy="250" r="7"/>
+    <circle cx="960" cy="110" r="7"/><circle cx="960" cy="210" r="7"/><circle cx="1070" cy="150" r="10"/>
+  </g>
+  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="70" y="125" font-size="68" font-weight="700" fill="#FFFFFF">Aarti Patel</text>
+    <rect x="72" y="148" width="80" height="4" fill="#4EA8DE"/>
+    <text x="70" y="205" font-size="38" fill="#4EA8DE">AI/ML Engineer</text>
+    <text x="70" y="250" font-size="26" fill="#C9D6E8">Computer Vision · Deep Learning · Python</text>
+  </g>
+</svg>
