@@ -15,6 +15,9 @@ I build computer vision and machine learning systems in Python, from model infer
 - **Automatic Number Plate Recognition (ANPR)**
 - **Real-time RTSP video analytics**
 - **AI-powered resume screening**
+- **Smoke and fire detection**
+- **Personal Protective Equipment (PPE) detection**
+- **AgroBot, an agriculture assistant**
 
 <sub>Source code and data from employer work are private.</sub>
 
